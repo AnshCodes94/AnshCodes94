@@ -18,7 +18,7 @@
 
 </div>
 
-<img src="assets/header-about.svg" width="100%" alt="about me" />
+<!-- <img src="assets/header-about.svg" width="100%" alt="about me" /> -->
 
 <!-- Hello! I'm **Ansh Bansal**, a **Computer Science & Engineering Student** based in Punjab, India. I enjoy building practical software, exploring programming concepts, and turning ideas into working projects.
 
