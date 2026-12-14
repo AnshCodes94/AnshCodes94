@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="assets/header-connect.svg" width="100%" alt="connect with me" />
+<!-- <img src="assets/header-connect.svg" width="100%" alt="connect with me" /> -->
 
 <p align="center">
   <a href="https://www.instagram.com/ansh_bansal_018?stkn=MXB5M24wbmN1OTZoOQ==" target="_blank">
@@ -20,7 +20,7 @@
 
 <img src="assets/header-about.svg" width="100%" alt="about me" />
 
-Hello! I'm **Ansh Bansal**, a **Computer Science & Engineering Student** based in Punjab, India. I enjoy building practical software, exploring programming concepts, and turning ideas into working projects.
+<!-- Hello! I'm **Ansh Bansal**, a **Computer Science & Engineering Student** based in Punjab, India. I enjoy building practical software, exploring programming concepts, and turning ideas into working projects.
 
 My GitHub profile serves as a central hub for my **academic coursework, university lab practicals, exam preparation materials, web applications, database projects, and programming experiments**.
 
@@ -29,9 +29,9 @@ My GitHub profile serves as a central hub for my **academic coursework, universi
 - 🌐 **Primary Tech Stack:** Python, Java, JavaScript, SQL, HTML5, CSS3
 - 🛠️ **Developer Tooling:** Git, GitHub, VS Code, Vercel
 - 🎯 **Current Focus:** Full-stack development, OOP, databases & data structures
-- ⚡ **Mindset:** Learn → Build → Break → Debug → Repeat
+- ⚡ **Mindset:** Learn → Build → Break → Debug → Repeat -->
 
-<img src="assets/header-toolbox.svg" width="100%" alt="my toolbox" />
+<!-- <img src="assets/header-toolbox.svg" width="100%" alt="my toolbox" /> -->
 
 <div align="center">
 
@@ -40,7 +40,7 @@ My GitHub profile serves as a central hub for my **academic coursework, universi
 </div>
 
 <br/>
-
+<!-- 
 | Domain / Category | Technologies & Tools |
 | :--- | :--- |
 | **Programming Languages** | `Python` `Java` `C` `JavaScript (ES6+)` |
@@ -48,9 +48,9 @@ My GitHub profile serves as a central hub for my **academic coursework, universi
 | **Databases & Management** | `SQL` `MySQL` `RDBMS Fundamentals` |
 | **Web & Frontend Development** | `HTML5` `CSS3` `JavaScript` `DOM` `Static Web Apps` |
 | **Tools & Platforms** | `Git` `GitHub` `VS Code` `Vercel` `Markdown` |
-| **Core CS** | `Data Structures` `Algorithms` `DBMS` `OOP` `Problem Solving` |
+| **Core CS** | `Data Structures` `Algorithms` `DBMS` `OOP` `Problem Solving` | -->
 
-<img src="assets/header-working.svg" width="100%" alt="what i'm working on" />
+<!-- <img src="assets/header-working.svg" width="100%" alt="what i'm working on" />
 
 <div align="center">
 
@@ -83,4 +83,4 @@ My GitHub profile serves as a central hub for my **academic coursework, universi
   <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/AnshCodes94/AnshCodes94/output/github-contribution-grid-snake.svg">
 </picture>
 
-</div>
+</div> -->
