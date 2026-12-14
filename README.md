@@ -1,40 +1,24 @@
 <div align="center">
 
-<img src="assets/header_professional.svg" width="100%" />
-
-<!-- Header Banner -->
-<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,2,10&height=220&section=header&text=ANSH%20BANSAL&fontSize=50&fontColor=ffffff&animation=twinkling&desc=CS%20STUDENT%20%7C%20JAVA%2C%20PYTHON%20%26%20FRONTEND%20DEVELOPER&descSize=16&descAlignY=70" width="100%" /> -->
-
-<!-- Dynamic Typing SVG Animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=67E8F9&center=true&vCenter=true&width=850&lines=Building+things+%26+breaking+things%2C+one+commit+at+a+time...;Computer+Science+Undergraduate+%F0%9F%8E%93;Java+%2B+Python+%2B+Data+Structures+Enthusiast+%E2%98%95;Frontend+Developer+(HTML+%2B+CSS+%2B+JavaScript+%2B+SQL)+%E2%9A%A1" alt="Typing SVG" />
-</a>
+<img src="assets/top.svg" width="100%" alt="Ansh Bansal - building things & breaking things, one commit at a time" />
 
 <br/>
 
-<!-- Connect With Me Links — Aurora Theme -->
-
-### 🌌 Connect With Me
+<img src="assets/header-connect.svg" width="100%" alt="connect with me" />
 
 <p align="center">
   <a href="https://www.instagram.com/ansh_bansal_018?stkn=MXB5M24wbmN1OTZoOQ==" target="_blank">
-    <img src="assets/icon-instagram.svg" alt="Instagram" height="60" />
+    <img src="assets/chip-instagram.svg" alt="Instagram" height="60" />
   </a>
   &nbsp;
   <a href="mailto:ansh122021@gmail.com">
-    <img src="assets/icon-email.svg" alt="Email" height="60" />
+    <img src="assets/chip-email.svg" alt="Email" height="60" />
   </a>
-  &nbsp;
-  <!-- <a href="https://github.com/AnshCodes94">
-    <img src="assets/icon-github.svg" alt="GitHub" height="60" />
-  </a> -->
 </p>
 
 </div>
 
----
-
-## 👨‍💻 About Me
+<img src="assets/header-about.svg" width="100%" alt="about me" />
 
 Hello! I'm **Ansh Bansal**, a **Computer Science & Engineering Student** based in Punjab, India. I enjoy building practical software, exploring programming concepts, and turning ideas into working projects.
 
@@ -47,23 +31,15 @@ My GitHub profile serves as a central hub for my **academic coursework, universi
 - 🎯 **Current Focus:** Full-stack development, OOP, databases & data structures
 - ⚡ **Mindset:** Learn → Build → Break → Debug → Repeat
 
----
-
-## 💻 Tech Stack & Tools
-
-### 🛠️ Interactive Tech Cloud
+<img src="assets/header-toolbox.svg" width="100%" alt="my toolbox" />
 
 <div align="center">
 
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,c,html,css,js,mysql,git,github,vscode,vercel&theme=dark" alt="Ansh's Tech Stack" />
-  </a>
+<img src="assets/stack.svg" width="100%" alt="Tech stack: Python, Java, C, HTML, CSS, JavaScript, React, MySQL, Git, GitHub, VS Code, Vercel, Markdown" />
 
 </div>
 
 <br/>
-
-### 🚀 Categorized Skills & Frameworks
 
 | Domain / Category | Technologies & Tools |
 | :--- | :--- |
@@ -74,9 +50,7 @@ My GitHub profile serves as a central hub for my **academic coursework, universi
 | **Tools & Platforms** | `Git` `GitHub` `VS Code` `Vercel` `Markdown` |
 | **Core CS** | `Data Structures` `Algorithms` `DBMS` `OOP` `Problem Solving` |
 
----
-
-## 🚀 What I'm Working On
+<img src="assets/header-working.svg" width="100%" alt="what i'm working on" />
 
 <div align="center">
 
@@ -91,26 +65,15 @@ My GitHub profile serves as a central hub for my **academic coursework, universi
 
 </div>
 
----
-
-## 📊 GitHub Stats
+<img src="assets/header-stats.svg" width="100%" alt="github stats" />
 
 <div align="center">
 
-<p align="center">
-  <!-- <img src="https://githubreadmestatsfast.vercel.app/api?username=AnshCodes94&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Ansh's GitHub Stats" width="48%" /> -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnshCodes94&theme=tokyonight&hide_border=true" alt="Ansh's GitHub Streak" width="48%" />
-</p>
-
-<!-- <p align="center">
-  <img src="https://githubreadmestatsfast.vercel.app/api/top-langs/?username=AnshCodes94&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-</p> -->
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=AnshCodes94&background=F3EAD8&stroke=D9C7A8&ring=8B5E3C&fire=B5651D&currStreakNum=3B2A1C&sideNums=3B2A1C&currStreakLabel=8B5E3C&sideLabels=6B4A33&dates=8A7360&hide_border=true" alt="Ansh's GitHub Streak" width="48%" />
 
 </div>
 
----
-
-## 🐍 Contribution Snake
+<img src="assets/header-snake.svg" width="100%" alt="contribution snake" />
 
 <div align="center">
 
@@ -121,5 +84,3 @@ My GitHub profile serves as a central hub for my **academic coursework, universi
 </picture>
 
 </div>
-
-<img src="footer.svg" width="100%" />
